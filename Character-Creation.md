@@ -29,7 +29,7 @@ Attributes start at 8. An attribute may be stepped down to step another attribut
 * Awareness
 * Conviction
 
-### Skills
+## Skills
 Skills start at 4. At creation, Players have 9 step-up points.
 * Athletics
 * Acrobatics
@@ -45,11 +45,11 @@ Skills start at 4. At creation, Players have 9 step-up points.
 * Sleight of Hand
 * Stealth
 
-#### Skill Specialties
+### Skill Specialties
 Start at a rating of 6 and can be upgraded, no specific list. Characters start out with 0 specialties, but can be adding through *Character Growth*.
 
-### Abilities
+## Abilities
 Characters start with 3 **Abilities**, traits that represent powers or aptitudes that go above and beyond the average person in the world. For *Acronists*, these abilities represent the 3 aspects of their chosen Primal Spirit. For other characters, their abilities can represent a number of different things depending on their concept—special equipment, weapons, gear, or specific powers/traits inherited from their ancestory or background. Each character starts with two 6 rated abilities, one 8 rated ability, and a single SFX attached to each ability. Higher ratings and more SFX can be added through *Character Growth*.
 
-### Signature Assets
+## Signature Assets
 Characters start with a single **Signature Asset**, rated 6, which represents a particularly iconic weapon, item, pet, or something else entirely that is tied to the Character. Signature assets can also represent more nebulous things, such as relationships with important organizations or characters within the world. 

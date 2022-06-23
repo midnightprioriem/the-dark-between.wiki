@@ -46,7 +46,7 @@ Skills start at 4. At creation, Players have 9 step-up points.
 * Stealth
 
 ### Skill Specialties
-Start at a rating of 6 and can be upgraded, no specific list. Characters start out with 0 specialties, but can be adding through *Character Growth*.
+Start at a rating of 6 and can be upgraded, no specific list. Characters start out with 1 specialty. More can be added through *Character Growth*.
 
 ## Abilities
 Characters start with 3 **Abilities**, traits that represent powers or aptitudes that go above and beyond the average person in the world. For *Acronists*, these abilities represent the 3 aspects of their chosen Primal Spirit. For other characters, their abilities can represent a number of different things depending on their concept—special equipment, weapons, gear, or specific powers/traits inherited from their ancestory or background. Each character starts with two 6 rated abilities, one 8 rated ability, and a single SFX attached to each ability. Higher ratings and more SFX can be added through *Character Growth*.

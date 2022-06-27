@@ -101,3 +101,5 @@ Your character is unstoppable in a fight.
 **Energy 8**<br/>
 Your character has access to the Primal Aspect of Energy.
 * *Absorption*: If your character succeeds in defending against some form of Energy attack, convert your opponent's effect die into a temporary asset to use on your next roll. Spend a PP to use this SFX even if your opponent succeeds.
+
+[The Big Book of SFX](https://docs.google.com/document/d/1JtaYzrwplSxkKZkjd9cUAfXxz_bxxKEFjZGj6QdWuKI/edit#heading=h.ir1ckn1kpuz7) has a very detailed overview of constructing different types of SFX.

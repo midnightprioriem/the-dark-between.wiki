@@ -85,4 +85,19 @@ Here are some example benefits:
 * Create an 8 asset for the rest of the scene
 
 Some SFX can switch the cost for a different sort of triggering mechanism, such as getting a heroic success or some other rp-based mechanism. Costs and triggers can also be combined if the SFX's *benefit* is more potent than usual.
-* 
+
+### Examples
+
+Here are some example SFX as related to Distinctions and Abilities.
+
+**Expert Marksman 8**<br/>
+Your character has trained to become an expert marksman, be it with firearms or more primitive weaponry.
+* *Critical Aim*: Spend a PP to step up **Expert Marksman**
+
+**Juggernaut 8**<br/>
+Your character is unstoppable in a fight.
+* *Guardian*: Spend a PP to suffer Physical stress in place of a nearby ally.
+
+**Energy 8**<br/>
+Your character has access to the Primal Aspect of Energy.
+* *Absorption*: If your character succeeds in defending against some form of Energy attack, convert your opponent's effect die into a temporary asset to use on your next roll. Spend a PP to use this SFX even if your opponent succeeds.

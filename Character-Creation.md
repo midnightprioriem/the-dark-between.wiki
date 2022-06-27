@@ -6,6 +6,7 @@ Trait Sets:
 * Skills + Specialties
 * Abilities
 * Signature Assets
+
 ## Concept
 Before creating any traits or assigning dice, the most important step in character creation is your **Concept**. Consider the type of character you want to play, what sort of role your character would like to have in the story. Think about what their upringing was like, their personality, and the sorts of abilities you want your character to have. 
 
@@ -30,7 +31,7 @@ Attributes start at 8. An attribute may be stepped down to step another attribut
 * Conviction
 
 ## Skills
-Skills start at 4. At creation, Players have 9 step-up points.
+Skills start at 4. At creation, Players have 9 step-up points. Starting out, skills have a max rating of 10.
 * Athletics
 * Acrobatics
 * Combat

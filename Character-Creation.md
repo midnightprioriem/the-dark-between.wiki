@@ -53,4 +53,36 @@ Start at a rating of 6 and can be upgraded, no specific list. Characters start o
 Characters start with 3 **Abilities**, traits that represent powers or aptitudes that go above and beyond the average person in the world. For *Acronists*, these abilities represent the 3 aspects of their chosen Primal Spirit. For other characters, their abilities can represent a number of different things depending on their concept—special equipment, weapons, gear, or specific powers/traits inherited from their ancestory or background. Each character starts with two 6 rated abilities, one 8 rated ability, and a single SFX attached to each ability. Higher ratings and more SFX can be added through *Character Growth*.
 
 ## Signature Assets
-Characters start with a single **Signature Asset**, rated 6, which represents a particularly iconic weapon, item, pet, or something else entirely that is tied to the Character. Signature assets can also represent more nebulous things, such as relationships with important organizations or characters within the world. 
+Characters start with a single **Signature Asset**, rated 6, which represents a particularly iconic weapon, item, pet, or something else entirely that is tied to the Character. Signature assets can also represent more nebulous things, such as relationships with important organizations or characters within the world.
+
+## Creating SFX
+
+For Distinctions and Abilities, players can create SFX, short for "special effect". These take the form of a *benefit* or *special bonus* that can occur under certain conditions. They are a way to break from the normal rules of the game, modify the outcome of tests and contests, and add more flavor to the story.
+
+### Creating SFX
+
+One way to look at SFX is as a combination of a cost and a benefit. The standard SFX has the cost of "use the distinction as a 4" and the benefit "earn a PP".
+
+Here's a list of sample costs to choose from:
+
+* Spend a PP
+* Step down a beneficial die (usually an attribute, skill, or asset)
+* Step up a non-beneficial die (usually a complication or stress)
+* Choose to do or introduce something risky/ill-advised/complicated ("When you walk into a volatile situation and cause trouble...")
+* Create an 8 complication
+* Shut down a trait set
+
+Here are some example benefits:
+
+* Earn a PP
+* Add a 6 to your dice pool
+* Step up a beneficial die (usually a specialty or asset)
+* Double a beneficial die
+* Step down a non-beneficial die (usually a complication or stress)
+* Introduce a non-mechanical story detail
+* Rename a complication ("I'm not **Sickened**, I'm **Angry**")
+* Reroll a single die
+* Create an 8 asset for the rest of the scene
+
+Some SFX can switch the cost for a different sort of triggering mechanism, such as getting a heroic success or some other rp-based mechanism. Costs and triggers can also be combined if the SFX's *benefit* is more potent than usual.
+* 

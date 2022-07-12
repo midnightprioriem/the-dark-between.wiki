@@ -103,3 +103,18 @@ Your character has access to the Primal Aspect of Energy.
 * *Absorption*: If your character succeeds in defending against some form of Energy attack, convert your opponent's effect die into a temporary asset to use on your next roll. Spend a PP to use this SFX even if your opponent succeeds.
 
 [The Big Book of SFX](https://docs.google.com/document/d/1JtaYzrwplSxkKZkjd9cUAfXxz_bxxKEFjZGj6QdWuKI/edit#heading=h.ir1ckn1kpuz7) has a very detailed overview of constructing different types of SFX.
+
+## Character Progression
+Throughout the course of the campaign, XP will be awarded by the GM for hitting specific milestones. The table below shows XP costs for improving your character through die increases or SFX additions.
+
+| Description | XP Cost |
+| ----------- | ----------- |
+| Upgrade a trait from 4 to 6 | 5 XP |
+| Train a new Specialty at Expert 8 | 10 XP |
+| Add a 6 Signature Asset | 10 XP |
+| Add a new SFX | 10 XP |
+| Upgrade a trait from 6 to 8 | 10 XP |
+| Add an 8 Signature Asset | 15 XP |
+| Upgrade an existing trait from 8 to 10 | 15 XP |
+| Add a 10 Signature Asset | 20 XP |
+| Upgrade an existing trait from 10 to 12 | 20 XP |
